@@ -218,6 +218,8 @@ nav a:hover{color:var(--ink);background:var(--lav)}nav a[aria-current=page]{colo
   .pc .m{color:var(--dim);font-size:14px;margin-bottom:10px}
   .res{border-left:3px solid var(--cor);padding-left:12px;margin:4px 0 12px;font-weight:500}
   .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+  /* line the 3D models up across a row of cards */
+  @media(min-width:761px){.pc:has(.m3) .m3{margin-top:auto}.pc:has(.m3) .tags{margin-top:14px;min-height:134px;align-content:flex-start}}
   .tags span{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--lav);color:var(--vio)}
   .feat .tags span{background:var(--bg)}
   .m3{margin:8px 0 14px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:8px 8px 4px}
